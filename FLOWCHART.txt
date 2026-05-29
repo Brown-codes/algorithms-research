@@ -1,0 +1,30 @@
+What is a Flowchart?
+A flowchart is a visual representation of a process or algorithm. It uses various symbols to denote different types of actions or steps in a process, making it easier to understand complex systems. Flowcharts are widely used in fields like programming, project management, and business analysis to illustrate workflows, decision points, and sequences of operations.
+
+Standard Flowchart Symbols
+Here are some common flowchart symbols along with their meanings:
+
+Symbol	Name	Description
+Oval	Start/End	Represents the beginning or end of a flowchart.
+Rectangle	Process	Indicates a process, action, or operation that is performed.
+Diamond	Decision	Represents a decision point, where a question is asked, leading to different paths based on the answer (Yes/No).
+Parallelogram	Input/Output	Used for input (data entry) or output (data display) operations.
+Arrow	Flow Line	Shows the direction of the flow of the process, connecting different symbols.
+Circle	Connector	Indicates a connection to another part of the flowchart, typically used when the flowchart is split across multiple pages.
+Document	Document	Represents a document or report generated in the process.
+Preparation	Preparation	Indicates a preparation step or setup in the process.
+Example Flowchart
+Here’s a simple example of a flowchart that illustrates the process of making a cup of tea:
+
+[Start] --> [Boil Water] --> [Add Tea Bag] --> [Pour Water] --> [Steep Tea] --> [Remove Tea Bag] --> [Add Sugar/Milk] --> [End]
+Explanation of the Example
+Start: The process begins.
+Boil Water: A process step where water is boiled.
+Add Tea Bag: Another process step where a tea bag is added to the water.
+Pour Water: The boiled water is poured into a cup.
+Steep Tea: The tea is allowed to steep.
+Remove Tea Bag: The tea bag is removed after steeping.
+Add Sugar/Milk: Optional step to enhance the tea's flavor.
+End: The process concludes.
+Conclusion
+Flowcharts are powerful tools for visualizing processes, making it easier to understand and communicate complex workflows. By using standard symbols, flowcharts provide a clear and concise way to represent the steps involved in any process.
