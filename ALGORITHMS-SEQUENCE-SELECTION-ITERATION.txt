@@ -1,0 +1,47 @@
+Building Blocks of Algorithms
+Algorithms are constructed using three fundamental building blocks: sequence, selection, and iteration. These components allow for the creation of complex algorithms by combining simple operations.
+
+1. Sequence
+Definition: Sequence refers to the straightforward execution of instructions in a specific order. Each step is executed one after the other.
+
+Example:
+
+1. Start
+2. Read input number (X)
+3. Add 10 to X
+4. Print the result
+5. End
+Explanation: In this example, the steps are performed in the order they are listed. The input number is read, 10 is added to it, and then the result is printed.
+
+2. Selection (IF)
+Definition: Selection allows the algorithm to choose between different paths based on a condition. The most common form of selection is the IF statement.
+
+Example:
+
+1. Start
+2. Read input number (X)
+3. IF X > 10 THEN
+     a. Print "X is greater than 10"
+   ELSE
+     b. Print "X is 10 or less"
+4. End
+Explanation: In this example, the algorithm checks if the input number 
+X
+X is greater than 10. If it is, it prints one message; otherwise, it prints a different message. This demonstrates how selection can alter the flow of execution based on conditions.
+
+3. Iteration (Loops)
+Definition: Iteration allows the algorithm to repeat a set of instructions multiple times until a certain condition is met. Common forms of iteration include loops such as "for" and "while".
+
+Example:
+
+1. Start
+2. Initialize counter (C) to 1
+3. WHILE C <= 5 DO
+     a. Print C
+     b. Increment C by 1
+4. End
+Explanation: In this example, the algorithm initializes a counter and uses a loop to print the value of the counter from 1 to 5. The loop continues until the counter exceeds 5, demonstrating how iteration can be used to repeat actions.
+
+Conclusion
+Understanding these three building blocks—sequence, selection, and iteration—is essential for constructing effective algorithms. By combining these elements, one can create complex algorithms that solve a wide range of problems.
+
