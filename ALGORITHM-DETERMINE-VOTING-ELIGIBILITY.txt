@@ -1,0 +1,20 @@
+Algorithm: Determine Voting Eligibility
+Problem: To check if a person is eligible to vote based on their age.
+
+Pseudocode
+1. Start
+2. Read input age (Age)
+3. IF Age >= 18 THEN
+     a. Print "You are eligible to vote."
+   ELSE
+     b. Print "You are not eligible to vote."
+4. End
+Explanation of the Pseudocode
+Start: The algorithm begins.
+Read input age: The user is prompted to enter their age, which is stored in the variable Age.
+IF statement: The algorithm checks if the age entered is greater than or equal to 18.
+If true: It prints a message indicating that the person is eligible to vote.
+If false: It prints a message indicating that the person is not eligible to vote.
+End: The algorithm concludes.
+Conclusion
+This pseudocode provides a clear and straightforward way to determine voting eligibility based on age. By using simple conditional logic, it effectively communicates the steps involved in the decision-making process.
